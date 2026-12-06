@@ -63,6 +63,8 @@ A curated list of awesome themes, plugins and more for [Obsidian](https://obsidi
 
 # Plugins
 
+- [NBrain Arabic BiDi & Scholarly Citations](https://github.com/NBrain-Studio/nbrain-obsidian-arabic-research) - Prevents bracket flipping on inline English citations (`[@cite]`), DOIs, LaTeX math, and clinical units inside Arabic RTL notes without altering YAML frontmatter or code blocks.
+
 <details>
 <summary></summary>
 
