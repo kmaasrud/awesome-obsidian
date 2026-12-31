@@ -134,6 +134,7 @@ A curated list of awesome themes, plugins and more for [Obsidian](https://obsidi
 | [Obsidian For Business](https://github.com/tallguyjenks/Obsidian-For-Business) | A combination of a template vault with initial structure and some Microsoft Office VBA Macros to facilitate a powerful, extensible, and flexible plain text workflow using Microsoft Office and Obsidian For Business. | [Bryan Jenks](https://github.com/tallguyjenks) |
 | [Sourcegraph knowledge bases extension](https://github.com/bobheadxi/sourcegraph-knowledge-bases) | Browse Markdown knowledge bases (e.g. Obsidian vaults or Foam repositories) in Sourcegraph. | [Robert Lin](https://github.com/bobheadxi) |
 | [Obweb](https://github.com/chenyukang/obweb/) | Web applcation to view and edit files in an Obsidian vault. Optimized for mobile devices. | [Yukang Chen](https://github.com/chenyukang) |
+| [KRouter Memory](https://github.com/krouter-memory/KRouter) | 100%-offline plain-Markdown long-term memory and MCP server that shares your Obsidian vault with Claude Code, Codex, Cursor, and Claude Desktop (zero write-time LLM tokens, source citations, superseded-rule hiding, and honest refusal). | [krouter-memory](https://github.com/krouter-memory) |
   
 ---
   
